@@ -4,28 +4,39 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "eldoradolake.com.br"
+        }
+      ],
+      "destination": "https://www.eldoradolake.com.br/:path*",
+      "statusCode": 301
+    },
+    {
       "source": "/pacotes",
-      "destination": "/#pacotes",
+      "destination": "/pacotes-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/pacote",
-      "destination": "/#pacotes",
+      "destination": "/pacotes-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/pacotes-de-pesca",
-      "destination": "/#pacotes",
+      "destination": "/pacotes-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/valores",
-      "destination": "/#pacotes",
+      "destination": "/pacotes-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/precos",
-      "destination": "/#pacotes",
+      "destination": "/pacotes-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
@@ -50,72 +61,87 @@
     },
     {
       "source": "/guia-de-pesca",
-      "destination": "/about",
+      "destination": "/guia-de-pesca-foz-do-areia",
+      "permanent": true
+    },
+    {
+      "source": "/guia-de-dourado",
+      "destination": "/guia-de-pesca-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/thiago-witeck",
-      "destination": "/about",
+      "destination": "/guia-de-pesca-foz-do-areia",
+      "permanent": true
+    },
+    {
+      "source": "/pesca-de-dourado",
+      "destination": "/pesca-de-dourado-foz-do-areia",
+      "permanent": true
+    },
+    {
+      "source": "/dourado-foz-do-areia",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/onde-pescamos",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/ondepescamos",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/lago-foz-do-areia",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/foz-do-areia",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/represa-foz-do-areia",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/rio-iguacu",
-      "destination": "/#sobre",
+      "destination": "/pesca-de-dourado-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/aeroporto-e-translado",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/aeroporto-translado",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/aeroporto",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/translado",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/transporte",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {
       "source": "/como-chegar",
-      "destination": "/contact",
+      "destination": "/como-chegar-foz-do-areia",
       "permanent": true
     },
     {

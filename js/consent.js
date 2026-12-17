@@ -392,14 +392,19 @@
         lastTriggerEl = null;
     }
 
+    function getPrivacyHref() {
+        return isPublicHttpEnvironment() ? '/privacy' : 'privacy.html';
+    }
+
     function buildBannerMarkup() {
+        const privacyHref = getPrivacyHref();
         return `
             <aside id="cookie-banner" class="cookie-banner" role="region" aria-labelledby="cookie-banner-title" hidden>
                 <div class="cookie-banner-content">
                     <div class="cookie-banner-text">
                         <h2 id="cookie-banner-title" class="cookie-banner-title">Privacidade e Cookies</h2>
                         <p>
-                            Usamos armazenamento essencial e, com sua permissão, análises e mídias externas (<a href="privacy.html">Política de Privacidade</a>).
+                            Usamos armazenamento essencial e, com sua permissão, análises e mídias externas (<a href="${privacyHref}">Política de Privacidade</a>).
                         </p>
                     </div>
                     <div class="cookie-banner-actions">
@@ -419,6 +424,7 @@
     }
 
     function buildModalMarkup() {
+        const privacyHref = getPrivacyHref();
         return `
             <div id="cookie-modal" class="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title" hidden>
                 <div class="cookie-modal-backdrop" data-cookie-close="true"></div>
@@ -433,7 +439,7 @@
                         <p class="cookie-modal-intro">
                             Gerencie como o site da Eldorado Lake pode utilizar tecnologias não essenciais.
                             O carregamento das fontes tipográficas (Google Fonts) ocorre apenas por requisição técnica de exibição da página.
-                            Saiba mais na <a href="privacy.html">Política de Privacidade</a>.
+                            Saiba mais na <a href="${privacyHref}">Política de Privacidade</a>.
                         </p>
 
                         <div class="cookie-category-list">

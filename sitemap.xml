@@ -6,13 +6,13 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
     <url>
         <loc>https://www.eldoradolake.com.br/</loc>
-        <lastmod>2026-08-27</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.00</priority>
         <image:image>
             <image:loc>https://www.eldoradolake.com.br/assets/images/hero_bg.webp</image:loc>
             <image:title>Eldorado Lake - Pesca Esportiva ao Dourado no Lago Foz do Areia</image:title>
-            <image:caption>Operação de pesca esportiva de alto padrão ao Rei do Rio</image:caption>
+            <image:caption>Operação de pesca esportiva ao dourado em Faxinal do Céu, Pinhão - PR</image:caption>
         </image:image>
         <image:image>
             <image:loc>https://www.eldoradolake.com.br/assets/images/logo_header.webp</image:loc>
@@ -20,8 +20,56 @@
         </image:image>
     </url>
     <url>
+        <loc>https://www.eldoradolake.com.br/guia-de-pesca-foz-do-areia</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/gallery_19.webp</image:loc>
+            <image:title>Guia de pesca Thiago Witeck com dourado no Lago Foz do Areia</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/barco_4.webp</image:loc>
+            <image:title>Embarcação plataformada Mercury e motor elétrico da Eldorado Lake</image:title>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://www.eldoradolake.com.br/pesca-de-dourado-foz-do-areia</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/gallery_2.webp</image:loc>
+            <image:title>Pesca esportiva de dourado no Lago Foz do Areia, Paraná</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/gallery_32.webp</image:loc>
+            <image:title>Dourado capturado nas águas límpidas do Lago Foz do Areia</image:title>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://www.eldoradolake.com.br/pacotes-de-pesca-foz-do-areia</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.95</priority>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/rancho_1.webp</image:loc>
+            <image:title>Varanda do Rancho Eldorado de frente para o Lago Foz do Areia</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.eldoradolake.com.br/assets/images/rancho_5.webp</image:loc>
+            <image:title>Área gourmet com churrasqueira no Rancho Eldorado</image:title>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://www.eldoradolake.com.br/como-chegar-foz-do-areia</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
         <loc>https://www.eldoradolake.com.br/about</loc>
-        <lastmod>2026-08-27</lastmod>
+        <lastmod>2026-12-17</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
         <image:image>
@@ -31,26 +79,26 @@
     </url>
     <url>
         <loc>https://www.eldoradolake.com.br/contact</loc>
-        <lastmod>2026-08-27</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.80</priority>
     </url>
     <url>
         <loc>https://www.eldoradolake.com.br/privacy</loc>
-        <lastmod>2026-08-27</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.50</priority>
+        <priority>0.40</priority>
     </url>
     <url>
         <loc>https://www.eldoradolake.com.br/terms</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.50</priority>
+        <priority>0.40</priority>
     </url>
     <url>
         <loc>https://www.eldoradolake.com.br/refund</loc>
-        <lastmod>2026-11-13</lastmod>
+        <lastmod>2026-12-16</lastmod>
         <changefreq>yearly</changefreq>
-        <priority>0.50</priority>
+        <priority>0.40</priority>
     </url>
 </urlset>

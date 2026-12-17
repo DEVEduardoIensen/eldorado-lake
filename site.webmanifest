@@ -31,7 +31,7 @@
       "name": "Pacotes de Pesca",
       "short_name": "Pacotes",
       "description": "Conheça nossos pacotes exclusivos de pesca ao Dourado",
-      "url": "/#pacotes",
+      "url": "/pacotes-de-pesca-foz-do-areia",
       "icons": [{ "src": "assets/icons/favicon-48x48.png", "sizes": "48x48" }]
     },
     {

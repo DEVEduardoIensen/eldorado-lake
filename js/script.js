@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+const runEldoradoApp = () => {
 
     const debounce = (func, wait = 20, immediate = true) => {
         let timeout;
@@ -69,7 +69,56 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
+    const initLocalDevCleanLinks = () => {
+        const host = window.location.hostname || '';
+        const isLocal =
+            window.location.protocol === 'file:' ||
+            host === 'localhost' ||
+            host === '127.0.0.1' ||
+            host === '[::1]';
+        if (!isLocal) return;
+
+        const cleanRoutes = new Set([
+            'about',
+            'contact',
+            'privacy',
+            'terms',
+            'refund',
+            'guia-de-pesca-foz-do-areia',
+            'pesca-de-dourado-foz-do-areia',
+            'pacotes-de-pesca-foz-do-areia',
+            'como-chegar-foz-do-areia'
+        ]);
+
+        const rewriteHref = (href) => {
+            if (!href || !href.startsWith('/') || href.startsWith('//')) return null;
+            const hashIdx = href.indexOf('#');
+            const pathPart = (hashIdx === -1 ? href : href.slice(0, hashIdx)).replace(/^\/+|\/+$/g, '');
+            const hashPart = hashIdx === -1 ? '' : href.slice(hashIdx);
+            if (pathPart === '') return `index.html${hashPart}`;
+            if (cleanRoutes.has(pathPart)) return `${pathPart}.html${hashPart}`;
+            return null;
+        };
+
+        document.querySelectorAll('a[href^="/"]').forEach((anchor) => {
+            const rewritten = rewriteHref(anchor.getAttribute('href'));
+            if (rewritten) {
+                anchor.setAttribute('href', rewritten);
+            }
+        });
+
+        document.addEventListener('click', (e) => {
+            const anchor = e.target && e.target.closest ? e.target.closest('a[href^="/"]') : null;
+            if (!anchor) return;
+            const rewritten = rewriteHref(anchor.getAttribute('href'));
+            if (rewritten) {
+                anchor.setAttribute('href', rewritten);
+            }
+        }, true);
+    };
+
     const init = () => {
+        initLocalDevCleanLinks();
         initHeroVideoPoster();
         initNavigation();
         initScrollEffects();
@@ -1107,7 +1156,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const sobreTitleLines = document.querySelectorAll('.sobre-anim-line');
         if (sobreTitleLines.length) {
-            gsap.to(sobreTitleLines, {
+            gsap.fromTo(sobreTitleLines, {
+                opacity: 0,
+                y: 40
+            }, {
                 opacity: 1,
                 y: 0,
                 duration: 1,
@@ -1122,7 +1174,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const sobreFades = document.querySelectorAll('.sobre-anim-fade');
         sobreFades.forEach(el => {
-            gsap.to(el, {
+            gsap.fromTo(el, {
+                opacity: 0,
+                y: 24
+            }, {
                 opacity: 1,
                 y: 0,
                 duration: 1,
@@ -1136,7 +1191,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const sobreCards = document.querySelectorAll('.sobre-anim-card');
         if (sobreCards.length) {
-            gsap.to(sobreCards, {
+            gsap.fromTo(sobreCards, {
+                opacity: 0,
+                y: 45
+            }, {
                 opacity: 1,
                 y: 0,
                 duration: 0.8,
@@ -1154,8 +1212,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (entry.isIntersecting) {
                     const el = entry.target;
                     const target = parseInt(el.dataset.target, 10);
+                    if (Number.isNaN(target)) {
+                        counterObserver.unobserve(el);
+                        return;
+                    }
                     const duration = 2000;
                     const start = performance.now();
+                    el.textContent = '0';
 
                     const animate = (now) => {
                         const elapsed = now - start;
@@ -1248,4 +1311,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     init();
     initGlobalParticles();
-});
+};
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', runEldoradoApp);
+} else {
+    runEldoradoApp();
+}
